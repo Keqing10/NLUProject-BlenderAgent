@@ -1,0 +1,2 @@
+# config.py - 在此填入你的DeepSeek API密钥
+DEEPSEEK_API_KEY = "sk-xxxxx"  # 请替换成真实密钥

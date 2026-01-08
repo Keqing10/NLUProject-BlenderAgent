@@ -1,0 +1,10 @@
+__pycache__
+.gradio
+.venv
+config.py
+generated_scripts/*
+!generated_scripts/.gitkeep
+render_output/*
+!render_output/.gitkeep
+out/
+*.log
